@@ -1,0 +1,17 @@
+Excited to share that I've completed Project 1 of my Data Analytics internship at DecodeLabs! 🚀
+
+Project: Data Cleaning & Preparation 🧹
+Dataset: 1,200 e-commerce orders, 14 columns
+
+What I did:
+✅ Audited missing values - found 309 blank CouponCode entries and labelled them "NO COUPON" instead of blindly filling with the mode (a blank here means no coupon was used)
+✅ Checked for duplicates on full rows, OrderID and TrackingNumber - 0 found
+✅ Standardised dates to ISO 8601, prices to 2 decimals, and text casing/whitespace
+✅ Proved integrity with live Excel formulas: 0 duplicate IDs, 0 bad dates, and TotalPrice = Quantity x UnitPrice on all 1,200 rows
+✅ Documented every change in a PDF change log
+
+Biggest takeaway: cleaning isn't about deleting data, it's about understanding what each value means.
+
+Code, cleaned data and change log on GitHub: [PASTE YOUR GITHUB REPO LINK]
+
+#DataAnalytics #DataCleaning #Python #Pandas #Excel #DecodeLabs #InternshipJourney #LearningInPublic
